@@ -1,0 +1,16 @@
+[ALERT 2025-09-03 09:59:25 UTC]
+🚨 ALERT 🚨
+
+🪙 LEASH ↔ USDT
+📋 Условие: Δ ≥ 0.10%
+
+💵 DEX: $35.300000
+💵 Gate: $35.010000
+📈 Спред: +0.83%  (+0.290000$/токен)
+
+🕒 2025-09-03 09:59:25 UTC UTC
+
+🔗 Ссылки:
+• <a href="https://dexscreener.com/shibarium/0x50de494cb6a2e17eea676c5589604dc16386da11">DexScreener пара</a>
+• <a href="https://www.gate.com/ru/trade/LEASH_USDT">Gate спот</a>
+⏳ Таймаут: 30 мин
